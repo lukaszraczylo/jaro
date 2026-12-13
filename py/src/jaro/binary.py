@@ -692,12 +692,12 @@ def loads_binary_py(data: bytes | bytearray | memoryview) -> Any:
 try:
     if os.environ.get("JARO_PURE"):
         raise ImportError
-    from jaro_native import \
-        JaroError as \
-        _NativeError  # type: ignore[import-not-found,unused-ignore]
-    from jaro_native import \
-        loads_binary as \
-        _native_loads  # type: ignore[import-not-found,unused-ignore]
+    from jaro_native import (  # type: ignore[import-not-found,unused-ignore]
+        JaroError as _NativeError,
+    )
+    from jaro_native import (  # type: ignore[import-not-found,unused-ignore]
+        loads_binary as _native_loads,
+    )
 except ImportError:
     NATIVE = False
 else:
