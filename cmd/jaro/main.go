@@ -11,9 +11,14 @@ import (
 	"io"
 	"os"
 	"path/filepath"
+	"time"
 
 	"github.com/lukaszraczylo/jaro"
+	telemetry "github.com/lukaszraczylo/oss-telemetry"
 )
+
+// version is set at release time with -ldflags "-X main.version=...".
+var version = "dev"
 
 func main() {
 	if len(os.Args) < 2 {
@@ -26,6 +31,8 @@ func main() {
 	schema := fs.String("s", "", "check: schema file (JARO text)")
 	asJSON := fs.Bool("j", false, "check: input is JSON")
 	fatal(fs.Parse(args))
+	telemetry.Send("jaro", version)
+	defer telemetry.Wait(2 * time.Second)
 	in, err := readInput(fs.Arg(0))
 	fatal(err)
 	switch cmd {

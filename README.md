@@ -320,6 +320,12 @@ Text `Unmarshal` loses to go-json on every file, and `Parse` loses on `canada` a
 | recipe_book | 0.035 ms | 0.028 ms | 0.022 ms | `Parse`, 1.6x faster |
 | twitter | 0.66 ms | 0.54 ms | 0.58 ms | binary, 1.2x faster |
 
+## Telemetry
+
+The `jaro` command sends one anonymous adoption ping when it runs a command: project name, version and timestamp. It has a 2-second timeout. The Go library sends nothing.
+
+To opt out, set `DO_NOT_TRACK=1`, `OSS_TELEMETRY_DISABLED=1` or `JARO_DISABLE_TELEMETRY=1`. See [oss-telemetry](https://github.com/lukaszraczylo/oss-telemetry#disabling-telemetry) for the wire format and source.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
