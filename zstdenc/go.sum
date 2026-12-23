@@ -1,2 +1,4 @@
 github.com/klauspost/compress v1.20.2 h1:v5tiZvm1KGLyg5d5oXdXe3lsSPrbEUiKoXGia//I7Qo=
 github.com/klauspost/compress v1.20.2/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
+github.com/lukaszraczylo/jaro v0.2.1 h1:8S8W389Z/AU29hGSeI8trWqYVzTcAerstbezV2rvbNY=
+github.com/lukaszraczylo/jaro v0.2.1/go.mod h1:fX6AJ8AUosreWpiu3LS2UTB0xcoOx9oG1Y2GiQGyMBg=

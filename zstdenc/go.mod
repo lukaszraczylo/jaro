@@ -4,7 +4,5 @@ go 1.25
 
 require (
 	github.com/klauspost/compress v1.20.2
-	github.com/lukaszraczylo/jaro v0.0.0
+	github.com/lukaszraczylo/jaro v0.2.1
 )
-
-replace github.com/lukaszraczylo/jaro => ../
